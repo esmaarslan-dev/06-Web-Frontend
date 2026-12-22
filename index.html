@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akıllı Görev Planlayıcı & Canlı Döviz</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://unpkg.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="py-5">
+
+    <header class="container text-center mb-5" data-aos="fade-down">
+        <h1 class="display-5 fw-bold">
+         <span id="typed-baslik">Akıllı Görev Planlayıcı & Canlı Döviz</span>   
+        </h1>
+        <p class="text-light opacity-75">Bootstrap 5, Glassmorphism ve Modern ES6+ JavaScript Uygulaması</p>
+    </header>
+
+    <main class="container">
+        <div class="row g-4">
+            <section class="col-lg-5" data-aos="fade-right">
+                <div class="glass-card p-4 h-100">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h4 class="mb-0">💱 Canlı Döviz Kurları</h4>
+                        <span class="badge bg-success">API Canlı</span>
+                    </div>
+                    <p class="small opacity-75">Güncel piyasa verileri asenkron olarak çekilmektedir.</p>
+                    <div class="p-3 mb-3 rounded bg-dark bg-opacity-50 d-flex justify-content-between">
+                        <span>🇺🇸 Amerikan Doları (USD)</span>
+                        <strong id="usd-kur" class="text-warning">Yükleniyor...</strong>
+                    </div>
+                    <div class="p-3 rounded bg-dark bg-opacity-50 d-flex justify-content-between">
+                        <span>🇪🇺 Euro (EUR)</span>
+                        <strong id="eur-kur" class="text-info">Yükleniyor...</strong>
+                    </div>
+                </div>
+            </section>
+
+            <section class="col-lg-7" data-aos="fade-left">
+                <div class="glass-card p-4 h-100">
+                    <h4 class="mb-3">✅ Günlük Görev Planlayıcı</h4>
+                    <div class="input-group mb-4">
+                        <input type="text" id="gorev-input" class="form-control bg-dark text-white border-secondary" placeholder="Yeni bir görev yazın (Örn: GitHub README güncelle)...">
+                        <button id="ekle-btn" class="btn btn-primary px-4 fw-semibold">Ekle</button>
+                    </div>
+                    <ul id="gorev-listesi" class="list-group list-group-flush rounded">
+                    </ul>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="https://jsdelivr.net"></script>
+    <script src="https://unpkg.com"></script>
+    <script src="https://unpkg.com"></script>
+    <script src="https://jsdelivr.net"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
